@@ -16,9 +16,15 @@ Simple! Just use it as a regular UIButton, but add this line to your code.
 `[buttonC stylizeWithType:CSButtonTypeInactive];`
 
 #Create your own CSButton styles
-`// CSButtonTypePrimaryWhite`
-`#define kCSButtonTypePrimaryWhiteBackgroundColor                UIColorFromRGB(0xffffff)`
-`#define kCSButtonTypePrimaryWhiteSelectedBackgroundColor        UIColorFromRGB(0xbfd7e9) `
-`#define kCSButtonTypePrimaryWhiteTextColor                      UIColorFromRGB(0x333333) `
-`#define kCSButtonTypePrimaryWhiteSelectedTextColor              UIColorFromRGB(0xffffff)`
-`#define kCSButtonTypePrimaryWhiteBorderColor                    UIColorFromRGB(0xd0d0d0)`
+` // CSButtonTypePrimaryWhite`
+
+` #define kCSButtonTypePrimaryWhiteBackgroundColor                UIColorFromRGB(0xffffff)`
+
+` #define kCSButtonTypePrimaryWhiteSelectedBackgroundColor        UIColorFromRGB(0xbfd7e9) `
+
+` #define kCSButtonTypePrimaryWhiteTextColor                      UIColorFromRGB(0x333333) `
+
+` #define kCSButtonTypePrimaryWhiteSelectedTextColor              UIColorFromRGB(0xffffff)`
+
+` #define kCSButtonTypePrimaryWhiteBorderColor                    UIColorFromRGB(0xd0d0d0)`
+
